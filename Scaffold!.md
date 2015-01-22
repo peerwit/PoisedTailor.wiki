@@ -1,0 +1,1 @@
+So it seems that everyone is cool with using Yeoman! So yo!
